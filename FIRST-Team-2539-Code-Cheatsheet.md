@@ -1,5 +1,3 @@
-# FIRST Team 2539 Code Cheatsheet
-
 ## Compiling Code
 1. Enter the code directory  
 `$ cd ~/code/build`

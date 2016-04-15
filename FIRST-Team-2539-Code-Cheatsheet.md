@@ -5,8 +5,8 @@
 `$ frcmake ../command-based`
 3. Compile the program  
 `$ make`
-4. Send the program to the robot  
-Connect to the robot's network  
+4. Connect to the robot's network  
+5. Send the program to the robot  
 `$ make deploy`
 
 ## Parts of a Command
